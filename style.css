@@ -1,21 +1,33 @@
-.profile-photo {
-    width: 200px;
-    height: 200px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #D99A91;
-}
-
 body {
-    background-color: #D99A91;
+    background-color: #F8E8E5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
 }
 
-.container {
-    background-color: #FFFFFF;
-    width: 70%;
-    margin: 50px auto;
-    padding: 30px;
-    border-radius: 20px;
-    text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+h1 {
+    color: #A65D68;
+    font-size: 40px;
+}
+
+h2 {
+    color: #80658F;
+    margin-top: 30px;
+}
+
+p {
+    color: #554747;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+li {
+    color: #554747;
+    font-size: 18px;
+    margin: 10px;
 }
